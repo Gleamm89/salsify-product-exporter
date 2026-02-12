@@ -1,0 +1,14 @@
+{
+  "name": "salsify-product-exporter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fetch product objects from Salsify and write them to JSON/JSONL.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
